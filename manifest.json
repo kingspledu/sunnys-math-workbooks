@@ -1,0 +1,107 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 36,
+    "sha256": "46ed15c4f98fb45848511601c56989383499bfe52a0dfedd0108b3793b0d80aa"
+  },
+  {
+    "path": ".nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "build_equations.py",
+    "bytes": 2927,
+    "sha256": "2a8896223f0b9bcc795bbaa537bcd0503052656f710fcfcb381875673f924c6c"
+  },
+  {
+    "path": "build_math_stages.py",
+    "bytes": 9289,
+    "sha256": "ae989297e8e56cbdb0de403f6be122d39cfed4742940b823cbc7a5e982d6cf17"
+  },
+  {
+    "path": "build_roots_english.py",
+    "bytes": 8732,
+    "sha256": "522121b6e0aaf1c11c66d79d41c917dd86c7d4eea4db6d8f395d29ed25233a81"
+  },
+  {
+    "path": "output/pdf/Sunnys_Math_Square_and_Cube_Roots_English.pdf",
+    "bytes": 25200,
+    "sha256": "442f3416abaa9a2ab98c35058c0ac8bc495de5ab185a9b64d7dea8a2a5cf6937"
+  },
+  {
+    "path": "output/pdf/Sunnys_Math_단계별연습_1부.pdf",
+    "bytes": 108171,
+    "sha256": "4959c551b89cc046d75fe486a422459db5eec9567331642baab103df7432f891"
+  },
+  {
+    "path": "output/pdf/Sunnys_Math_단계별연습_2부.pdf",
+    "bytes": 108152,
+    "sha256": "bec1cd03ca5b50b8b6e075973bbfbd1d86dc356d2be311d227c8f4909513d1ec"
+  },
+  {
+    "path": "output/pdf/Sunnys_Math_숙제_5유형.pdf",
+    "bytes": 36477,
+    "sha256": "35828ac0a861cc2420dc729044c8118c6f86f671cb470d36c34fe672d6401d01"
+  },
+  {
+    "path": "output/pdf/Sunnys_Math_일차방정식_100문제.pdf",
+    "bytes": 51448,
+    "sha256": "ece16a3cc3987c4ed98b9c1b7c6f572bb490076d815f151720f9c2909a6374b0"
+  },
+  {
+    "path": "prepare_public_archive.py",
+    "bytes": 6057,
+    "sha256": "8375f9dccceeabc94e57b10f42906838ce7f400ba421f215207940c63a61c3a3"
+  },
+  {
+    "path": "README.md",
+    "bytes": 3296,
+    "sha256": "bd57e91b690b9987e5d969f5a12a5aa24b88dbbb2d4289cce4c3c58b73cc12ce"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 53,
+    "sha256": "4871de5adeec3f786515c29a6fda2d6c4d2c13628a6c9782a9b35cdcdbe789b2"
+  },
+  {
+    "path": "tmp/pdfs/equations-0.png",
+    "bytes": 20777,
+    "sha256": "eb110ab19e95bfd3b4499351bb16ae9296096980f394652f189783cf3ac81bad"
+  },
+  {
+    "path": "tmp/pdfs/equations-10.png",
+    "bytes": 23947,
+    "sha256": "b54f5c6c0151207872fcd71f84578b9f7b0012f71e4574ce6b27a28d0bbd0947"
+  },
+  {
+    "path": "tmp/pdfs/equations-16.png",
+    "bytes": 18292,
+    "sha256": "37ef12b67591333919b885aecfabf17995fee5e2c5906b40181a17afd4879133"
+  },
+  {
+    "path": "tmp/pdfs/math-audit.json",
+    "bytes": 9020,
+    "sha256": "70225a60737a2db52bf5ce4e52554a9d1398f536cfc479196b11828069a0730d"
+  },
+  {
+    "path": "tmp/pdfs/review-0.png",
+    "bytes": 176840,
+    "sha256": "aa0ebe46bad27930e66a0d1e958fe204b977862faf6249ef0ca3186cd8652b5c"
+  },
+  {
+    "path": "tmp/pdfs/review-1.png",
+    "bytes": 177339,
+    "sha256": "365de3a80462d6e7f04d3fe7f4ed5562de67bab3e91ce227ac5a2d0487b2e05b"
+  },
+  {
+    "path": "tmp/pdfs/review-2.png",
+    "bytes": 51439,
+    "sha256": "d4d3e45e2911f1abbec7d81030e68cda035c5fbc9cde9bc82a399c99cb8be18f"
+  },
+  {
+    "path": "tmp/pdfs/roots-english-review.png",
+    "bytes": 242275,
+    "sha256": "483dd8704f3d8cd75bb02b5e546a2434a32b905c21f196a77f8d35c93cff2c3c"
+  }
+]
